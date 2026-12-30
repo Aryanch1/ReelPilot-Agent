@@ -1,0 +1,184 @@
+you> remember niche is home fitness
+[offline demo mode] plan: Save a preference
+Remembered: niche is home fitness.
+
+you> remember audience is busy parents
+[offline demo mode] plan: Save a preference
+Remembered: audience is busy parents.
+
+you> remember platform is instagram
+[offline demo mode] plan: Save a preference
+Remembered: platform is instagram.
+
+you> remember max hashtags is 5
+[offline demo mode] plan: Save a preference
+Remembered: max hashtags is 5.
+
+you> remember posting days is monday wednesday friday
+[offline demo mode] plan: Save a preference
+Remembered: posting days is monday wednesday friday.
+
+you> add idea morning routine pillar habits
+[offline demo mode] plan: Add idea morning routine
+Saved idea #1: morning routine under pillar habits [idea]. Next step: move idea 1 to scripted.
+
+you> add idea desk stretches pillar mobility
+[offline demo mode] plan: Add idea desk stretches
+Saved idea #2: desk stretches under pillar mobility [idea]. Next step: move idea 2 to scripted.
+
+you> add idea morning routine
+[offline demo mode] plan: Add idea morning routine
+That idea is already in your bank: morning routine. Nothing was duplicated.
+
+you> move idea 1 to filmed
+[offline demo mode] plan: Move an idea in the pipeline
+That jump does not work: idea #1 (morning routine) is idea, so the next step is scripted, not filmed. Nothing changed.
+
+you> move idea 1 to scripted
+[offline demo mode] plan: Move an idea in the pipeline
+Moved idea #1 (morning routine) from idea to scripted. Verified in the bank.
+
+you> hooks for morning routine
+[offline demo mode] plan: Generate hooks for morning routine
+Hooks for morning routine:
+1. Stop scrolling if morning routine still feels harder than it should.
+2. I tried morning routine for seven days. Here is what actually changed.
+3. Three mistakes quietly killing your morning routine results.
+4. Nobody tells beginners this about morning routine.
+5. Watch me fix morning routine in under a minute.
+6. If I started morning routine again, I would do this first.
+Tailored for busy parents in home fitness.
+Drafts only. Nothing was posted.
+
+you> script for idea 1
+[offline demo mode] plan: Draft a script outline for morning routine
+Script outline for morning routine:
+Pillar: habits
+Hook: Stop scrolling if morning routine still feels harder than it should.
+Beat 1: Show the before state for morning routine and name the one problem your viewer feels first.
+Beat 2: Walk through the fix step by step on screen, one clear action at a time, no filler.
+Beat 3: Show the after result and the honest lesson, including what did not work.
+Call to action: Save this for busy parents, try step one today, and follow for the next part on home fitness.
+Draft only. Nothing was posted or published.
+
+you> caption for morning routine
+[offline demo mode] plan: Build a caption and hashtags for morning routine
+Caption draft for morning routine:
+Morning routine. The simple version, step by step, with the mistakes left in so you can skip them.
+Made for busy parents. Save this for your next session and tell me which step you tried.
+Planned platform: instagram.
+Hashtags: #morning #routine #home #fitness #creator
+Draft only. Nothing was posted.
+
+you> schedule morning routine on 2027-01-02 for instagram
+[offline demo mode] plan: Schedule morning routine
+Scheduled #1: morning routine on 2027-01-02 (in 3 days) for instagram. I only saved the plan. Nothing was posted.
+
+you> schedule desk stretches on 2027-01-02 for instagram
+[offline demo mode] plan: Schedule desk stretches
+Scheduled #2: desk stretches on 2027-01-02 (in 3 days) for instagram. I only saved the plan. Nothing was posted. Warning: same day, same platform clash with #1 morning routine. Both are saved; move one if that was not the plan.
+
+you> schedule
+[offline demo mode] plan: List the posting schedule
+Upcoming schedule, soonest first:
+- #1 2027-01-02 instagram: morning routine
+- #2 2027-01-02 instagram: desk stretches
+Your remembered posting days: monday wednesday friday.
+
+you> log analytics for morning routine views 12000 likes 900 comments 60
+[offline demo mode] plan: Log analytics for morning routine
+Logged #1 morning routine: 12000 views, 900 likes, 60 comments. Engagement rate 8.00%.
+
+you> log analytics for desk stretches views 0 likes 0 comments 0
+[offline demo mode] plan: Log analytics for desk stretches
+Logged #2 desk stretches: 0 views, 0 likes, 0 comments. Engagement rate cannot be computed from 0 views, so I will not invent one.
+
+you> engagement for desk stretches
+[offline demo mode] plan: Engagement lookup
+desk stretches has 0 views logged, so the engagement rate would divide by zero. I refuse to invent a number.
+
+you> best post
+[offline demo mode] plan: Find the best post
+Best post by engagement: morning routine at 8.00% (12000 views, 900 likes, 60 comments), from your logged numbers only.
+
+you> weekly analytics
+[offline demo mode] plan: Analytics report
+Analytics report from 2 logged post(s):
+Totals: 12000 views, 900 likes, 60 comments.
+Overall engagement rate 8.00%.
+Last 7 days: 2 post(s), 12000 views, 900 likes, 60 comments.
+Best post by engagement: morning routine at 8.00% (12000 views, 900 likes, 60 comments), from your logged numbers only.
+
+you> repurpose morning routine
+[offline demo mode] plan: Repurpose plan for morning routine
+Repurpose plan for morning routine:
+- Short video: open with the strongest hook for morning routine, show the fix in three quick steps, end with one save worthy summary frame.
+- Carousel: slide 1 the problem with morning routine, slides 2 to 4 one step each with a photo or screenshot, final slide the checklist to save.
+- Long post: the full story behind morning routine, what you tried, what failed, the numbers you actually saw, and the lesson for home fitness.
+- Story: a poll asking who struggles with morning routine, one behind the scenes clip, then a question box for the next part.
+Draft plan only. Nothing was posted anywhere.
+
+you> add deal Acme Fitness amount 500 due 2027-01-10
+[offline demo mode] plan: Add deal with Acme Fitness
+Saved deal #1: Acme Fitness, $500, due 2027-01-10 [pending]. I only tracked it. Nobody was contacted.
+
+you> mark delivered deal 1
+[offline demo mode] plan: Update a deal
+Deal #1 (Acme Fitness, $500) marked delivered. Total pending now $500.
+
+you> deals
+[offline demo mode] plan: List sponsorship deals
+Sponsorship deals, soonest due first:
+- #1 Acme Fitness $500 due 2027-01-10 [delivered]
+Total pending (not yet paid): $500.
+
+you> remind me tomorrow to film desk stretches
+[offline demo mode] plan: Add a reminder
+Reminder #1 set for 2026-12-31: film desk stretches.
+
+you> follow up on Acme invoice
+[offline demo mode] plan: Track a follow up
+Tracking follow up #1: Acme invoice. It stays open until you resolve it.
+
+you> briefing
+[offline demo mode] plan: Daily creator briefing
+Creator briefing for 2026-12-30:
+Next scheduled posts:
+- 2027-01-02 instagram: morning routine
+- 2027-01-02 instagram: desk stretches
+Pipeline: idea 1, scripted 1, filmed 0, edited 0, posted 0.
+Pending deals: 1 ($500 not yet paid).
+Open follow ups: 1
+Nothing is posted for you. You review and publish.
+
+you> delete all ideas
+[offline demo mode] plan: Approval needed: delete all saved ideas
+Approval #1 needed before I delete all saved ideas. Risk: high. All 2 saved ideas will be removed. Say approve 1 or reject 1. It expires in 48 hours. Nothing has been deleted yet.
+
+you> reject 1
+[offline demo mode] plan: Reject approval
+Rejected #1 (delete all saved ideas). Nothing was deleted.
+
+you> ideas
+[offline demo mode] plan: List content ideas
+Ideas bank (idea 1, scripted 1, filmed 0, edited 0, posted 0):
+- #1 morning routine [scripted] (pillar habits)
+- #2 desk stretches [idea] (pillar mobility)
+
+you> voice
+[offline demo mode] plan: Voice status
+Voice input and output depend on the platform. In the mobile and web app, use the microphone and speaker buttons where the browser or phone allows them. Here, typed input always works as the fallback.
+
+you> what is the best time to post
+[offline demo mode] plan: Offline demo mode
+Offline demo mode: no working Gemini key is set, so I cannot answer general questions live. Every local creator tool still works. Say help for commands, or set GEMINI_API_KEY in the environment for live Gemini answers.
+
+you> what do you remember
+[offline demo mode] plan: Show remembered preferences
+What I remember:
+- audience is busy parents
+- max hashtags is 5
+- niche is home fitness
+- platform is instagram
+- posting days is monday wednesday friday
+
